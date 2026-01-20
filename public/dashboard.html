@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-container">
+
+<!-- HEADER -->
+<div class="dashboard-header">
+  <h1>📊 Admin Dashboard</h1>
+  <button class="logout-btn" onclick="logout()">Logout</button>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat-box">
+    <p>Total Departments</p>
+    <h2 id="totalDepartments">0</h2>
+  </div>
+  <div class="stat-box">
+    <p>Total Employees</p>
+    <h2 id="totalEmployees">0</h2>
+  </div>
+</div>
+
+<!-- DEPARTMENT TABLE -->
+<div class="dashboard-table">
+  <div class="table-header">
+    <span>Department Name</span>
+    <span>Employee Count</span>
+    <span>Actions</span>
+  </div>
+
+  <div id="departments"></div>
+</div>
+
+<script src="js/script.js"></script>
+<script>
+  // Check if user is logged in
+  checkSession();
+  
+  // Load departments
+  loadDepartments();
+</script>
+
+</body>
+</html>

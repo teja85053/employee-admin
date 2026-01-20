@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Employee</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <button class="back" onclick="window.location.href='department.html'">← Back to Department</button>
+  
+  <h2 style="margin: 20px 0; color: #333;">Add New Employee</h2>
+
+  <input id="name" type="text" placeholder="Employee Name" required>
+  <input id="age" type="number" placeholder="Age" min="18" max="100" required>
+  <input id="role" type="text" placeholder="Job Role" required>
+  <input id="salary" type="number" placeholder="Monthly Salary (₹)" min="0" step="1000" required>
+
+  <button onclick="addEmployee()" style="margin-top: 10px;">💾 Save Employee</button>
+</div>
+
+<script src="js/script.js"></script>
+<script>
+  // Check if user is logged in
+  checkSession();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department Details</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <button class="back" onclick="window.location.href='dashboard.html'">← Back to Dashboard</button>
+  
+  <div class="top-bar">
+    <h2 id="deptName"></h2>
+    <button onclick="window.location.href='addEmployee.html'">➕ Add Employee</button>
+  </div>
+
+  <div class="employee-table">
+    <div class="employee-header">
+      <span>Employee Name</span>
+      <span>Role</span>
+      <span>Salary</span>
+    </div>
+    <div id="employees"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+<script>
+  // Check if user is logged in
+  checkSession();
+  
+  // Display department name
+  document.getElementById("deptName").innerText =
+    localStorage.getItem("deptName") || "Department";
+
+  // Load employees
+  loadEmployees();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Details</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+  <button class="back" onclick="window.location.href='department.html'">← Back to Department</button>
+
+  <div id="detail" class="employee-detail-card">
+    <p style="text-align: center; color: #666;">Loading employee details...</p>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+<script>
+  // Check if user is logged in
+  checkSession();
+  
+  // Load employee details
+  loadEmployeeDetail();
+</script>
+
+</body>
+</html>
